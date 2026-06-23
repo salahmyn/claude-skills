@@ -1,0 +1,7 @@
+{
+  "name": "name-validation",
+  "version": "1.0.0",
+  "description": "Validate a proposed project, product, or brand name — checks prior art, same-scope collisions, trademark signals, and distinctiveness, with an optional domain and social-handle availability step.",
+  "author": { "name": "Salah Al-Nawah", "url": "https://github.com/salahmyn" },
+  "repository": "https://github.com/salahmyn/claude-skills"
+}

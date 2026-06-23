@@ -1,0 +1,14 @@
+{
+  "name": "salahmyn-skills",
+  "description": "Personal collection of Claude Code skills.",
+  "owner": { "name": "Salah Al-Nawah", "url": "https://github.com/salahmyn" },
+  "plugins": [
+    {
+      "name": "name-validation",
+      "source": "./plugins/name-validation",
+      "description": "Validate a proposed project, product, or brand name — prior art, same-scope collisions, trademark signals, distinctiveness, and optional domain/social-handle availability.",
+      "version": "1.0.0",
+      "category": "productivity"
+    }
+  ]
+}
